@@ -70,7 +70,13 @@ These loaders can be inserted mid-graph instead.
 ---
 ## Installation
 
-Clone the repository into your `custom_nodes` folder.
+1.Clone the repository into your `custom_nodes` folder.
+```
+git clone "https://github.com/u5dev/comfyUI_u5_VramFREE.git"
+```
+
+2. Restart ComfyUI.
+
 
 ---
 ## Basic Usage

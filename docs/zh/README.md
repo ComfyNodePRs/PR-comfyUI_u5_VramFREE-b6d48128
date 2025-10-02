@@ -70,7 +70,10 @@ u5_FreeVRAM 用于优化 ComfyUI 工作流中的内存管理，帮助你在有�
 ---
 ## 安装
 
-将仓库 clone 到 `custom_nodes` 目录中即可。
+1. 将仓库 clone 到 `custom_nodes` 目录中即可。
+git clone "https://github.com/u5dev/comfyUI_u5_VramFREE.git"
+
+2. 重启 ComfyUI。
 
 ---
 ## 基本用法

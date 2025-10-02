@@ -71,10 +71,12 @@ VRAMメモリのクリーンアップを提供します。
 ---
 ## インストール
 
-gitを`custom_node`フォルダにCloneしてください。
+1. gitを`custom_node`フォルダにCloneしてください。
 ```bash
 git clone "https://github.com/u5dev/comfyUI_u5_VramFREE.git"
 ```
+
+2. ComfyUIを再起動してください。
 
 ---
 ## 基本的な使い方
