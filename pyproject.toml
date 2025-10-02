@@ -1,0 +1,36 @@
+[project]
+name = "u5_VramFREE"
+version = "1.1.0"
+description = "ComfyUI Memory Management and VRAM Optimization Custom Node - Free VRAM with sequential model loading support"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+keywords = ["comfyui", "vram", "memory", "optimization", "custom-node"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.optional-dependencies]
+monitoring = ["psutil>=5.8.0"]
+
+[project.urls]
+Repository = "https://github.com/u5dev/comfyUI_u5_VramFREE"
+Documentation = "https://github.com/u5dev/comfyUI_u5_VramFREE/blob/main/README.md"
+Issues = "https://github.com/u5dev/comfyUI_u5_VramFREE/issues"
+Homepage = "https://github.com/u5dev/comfyUI_u5_VramFREE"
+
+[tool.comfy]
+PublisherId = "u5dev"
+DisplayName = "u5 FreeVRAM - Memory Management"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
